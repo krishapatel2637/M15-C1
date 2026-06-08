@@ -1,0 +1,13 @@
+import numpy as np
+arr = np.arange(10)
+print("Original Array:")
+print(arr)
+new_arr = np.where(arr % 2 == 1, -1, arr)
+print("\nArray after replacing odd numbers with -1:")
+print(new_arr)
+arr_2d = arr.reshape(2, 5)
+print("\n2D Array:")
+print(arr_2d)
+even_sum = np.sum(arr[arr % 2 == 0])
+print("\nSum of all even numbers:")
+print(even_sum)
